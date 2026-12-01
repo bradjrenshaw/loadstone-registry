@@ -54,6 +54,7 @@ downloading from their releases page today.
 ## What's listed
 
 - `blindfold` — screen-reader accessibility for Balatro
+- `guide-cat` — screen-reader accessibility for Exploding Kittens 2
 - `lovely-injector` — runtime Lua injector (tool; registry-pinned to
   upstream releases with audited hashes)
 - `say-the-spire-2` — screen-reader accessibility for Slay the Spire 2
