@@ -1,0 +1,5 @@
+{
+  "kind": "link",
+  "source": "github:Leos-Khai/ygol-access",
+  "packages": ["ygol-access", "yugioh-lotd-le"]
+}
