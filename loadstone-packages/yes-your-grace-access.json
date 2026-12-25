@@ -1,0 +1,5 @@
+{
+  "kind": "link",
+  "source": "github:aradix85/yes-your-grace-access",
+  "packages": ["yes-your-grace-access", "yes-your-grace"]
+}
